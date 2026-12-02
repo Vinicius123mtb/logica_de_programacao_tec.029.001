@@ -11,12 +11,12 @@
 #  "Usuário está com obesidade mórbida"
 
 nome = input("Informe o seu nome: ").strip().title()
-massa = float(input("Informe a massa muscular: ").replace(",","."))
-altura = float(input("Informe sua altura: ").replace(",","."))
+massa = float(input("Informe a massa em kg: ").replace(",","."))
+altura = float(input("Informe sua altura em metros: ").replace(",","."))
 
 imc = massa/(altura**2)
 
-print(f"Seu IMC é: {imc}.")
+print(f"Seu IMC é: {imc:.2f}.")
 
 if imc <18.5:
     print(f"Usuário está abaixo do peso.")
@@ -26,7 +26,7 @@ elif imc <30:
     print(f"Usuário está acima do peso.")
 elif imc <35:
     print(f"Usuário está obeso.")
-elif imc<40:
+elif imc <40:
     print(f"Usuário está com obesidade nível 2.")
 else:
     print(f"Usuário está com obesidade mórbida.")
