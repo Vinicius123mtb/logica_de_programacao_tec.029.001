@@ -8,26 +8,21 @@ nomes = []
 
 os.system("cls")
 while True:
-    print("1 - Inserir novo nome")
-    print("2 - Exibir lista")
-    print("3 - Sair do programa")
+    print("1 - Inserir nome e exibir lista")
+    print("2 - Sair")
     opcao = input("Opção desejada: ").strip()
     os.system("cls")
     match opcao:
         case "1":
-            nome = input("Informe o novo nome: ").strip().title()
-
-            nomes.append(nome)
-
+            novo_nome = input("Informe o novo nome: ").strip().title()
+            nomes.append(novo_nome)
             os.system("cls")
-            print("Nome cadastrado com sucesso!")
-            continue
-        case "2":
+            print("Novo nome cadastrado com sucesso")
             nomes.sort()
             for nome in nomes:
                 print(nome)
             continue
-        case "3":
+        case "2":
             break
         case _:
             print("Opção inválida.")
